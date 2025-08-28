@@ -8,8 +8,8 @@ import time
 from scapy.all import IP, TCP, UDP, ICMP, send, raw
 from telebot import types
 
-TOKEN = "YOUR_ACTUAL_TOKEN"
-ADMIN_CHAT_ID = YOUR_ACTUAL_ID
+TOKEN = "7807415210:AAEDOLziZJZRYh4h-jWn-z6xfQvUiNrqtBc"
+ADMIN_CHAT_ID = 6628839896
 MAX_PACKETS = 1000000  # Industrial-grade flood volume
 
 bot = telebot.TeleBot(TOKEN)
@@ -158,4 +158,5 @@ def is_valid_ip(ip):
 
 if __name__ == "__main__":
     print("DDOS-Telegram-BOT v2")
+
     bot.infinity_polling()
